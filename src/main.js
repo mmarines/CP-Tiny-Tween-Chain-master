@@ -1,6 +1,6 @@
 // Code Practice: Tiny Tween Chain
-// Name:
-// Date:
+// Name: Max Marinescu
+// Date: 3/2/26
 
 // CODE ARMOR
 'use strict'
